@@ -28,6 +28,11 @@ T1DATA   DFHMDF POS=(01,69),                                           X
                LENGTH=10,                                              X
                ATTRB=(ASKIP,BRT,FSET),                                 X
                PICOUT='X(10)'
+               
+io00169   DFHMDF POS=(01,69),                                          x
+               LENGTH=10,                                              X
+               ATTRB=(ASKIP,BRT,FSET),                                 X
+               PICOUT='X(10)'
 *
 * CAMPO CONSTANTE
 *
